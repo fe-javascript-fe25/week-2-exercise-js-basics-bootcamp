@@ -95,7 +95,9 @@ let sentence =
 **12** Tilldela variabeln `myName` ett värde, och använd sedan strängkonkatenering för att stoppa in den i meningen istället för `N` .
 
 ```javascript
-let myName = "<Ditt namn>"`Hej N din gamle knasboll!`;
+let myName = "<Ditt namn>"
+
+`Hej N din gamle knasboll!`;
 ```
 
 **13** Gör en _template string_ där `N` ersätts med variabeln `myName`.
